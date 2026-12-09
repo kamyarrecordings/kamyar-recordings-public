@@ -1,0 +1,47 @@
+.recitations-page .work-meta { font-size: .9rem; }
+.recitations-page .work-narrator { font-size: .95rem; }
+.recitations-page audio { display: block; width: 100%; max-width: 100%; min-width: 0; margin-block: .85rem; direction: ltr; }
+.recitation-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .94fr);
+  gap: clamp(1.5rem, 6vw, 6rem);
+  align-items: center;
+  padding-block: clamp(2rem, 5vw, 5rem);
+}
+.recitation-feature h1 { font-size: clamp(3.2rem, 7vw, 6.4rem); margin-block-end: .8rem; }
+.recitation-feature h1 em { color: var(--wine); font-style: normal; }
+.recitation-feature-art { align-self: stretch; min-height: 29rem; position: relative; }
+.recitation-feature-art a { position: absolute; inset: 0; display: block; }
+.recitation-feature-image { height: 100%; object-fit: cover; border-radius: .35rem; }
+.recitation-social { color: var(--muted); font-size: .9rem; }
+.recitation-feature-player { max-width: 34rem; margin-block-start: 1.6rem; padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: .35rem; }
+.recitation-feature-player h2 { font-size: clamp(1.55rem, 3vw, 2.3rem); }
+.recitations-page .work-cover { display: block; }
+.recitations-page .work-image { aspect-ratio: 16 / 9; height: auto; }
+.recitations-page .work-card h3 a, .recitation-feature-player h2 a { text-decoration: none; }
+.recitations-page .work-card h3 a:hover, .recitation-feature-player h2 a:hover { text-decoration: underline; }
+.recitation-detail { max-width: 67rem; padding-block: clamp(2rem, 5vw, 4rem); }
+.recitation-back { display: inline-block; margin-block-end: 1.5rem; font-weight: 700; }
+.recitation-detail-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .88fr); gap: clamp(1.25rem, 5vw, 5rem); align-items: center; margin-block-start: 1.25rem; }
+.recitation-detail h1 { font-size: clamp(2.4rem, 6vw, 5.6rem); margin-block: .3rem .8rem; }
+.recitation-video {
+  display: block;
+  justify-self: center;
+  width: min(100%, 23rem);
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: #131817;
+  border-radius: .35rem;
+}
+.recitation-audio-title { margin-block-start: 1.5rem; font-size: 1.2rem; }
+.recitation-transcript { margin-block-start: 2.5rem; padding: clamp(1rem, 4vw, 2.6rem); background: var(--soft); border-inline-start: 3px solid var(--wine); border-radius: .25rem; }
+.recitation-transcript h2 { font-size: clamp(1.6rem, 4vw, 2.45rem); margin-block-end: .8rem; }
+.recitation-transcript p { font: clamp(1.15rem, 2.7vw, 1.6rem)/2 var(--serif); white-space: pre-line; }
+.recitation-share { min-height: 2.75rem; margin-inline-start: .5rem; padding: .3rem .8rem; border: 1px solid var(--line); border-radius: .25rem; background: transparent; color: inherit; cursor: pointer; }
+@media (max-width: 700px) {
+  .recitation-feature, .recitation-detail-grid { grid-template-columns: minmax(0, 1fr); }
+  .recitation-feature-art { min-height: 0; }
+  .recitation-feature-art a { position: static; }
+  .recitation-feature-image { height: auto; aspect-ratio: 16 / 9; }
+  .recitation-video { width: min(100%, 20rem, 40vh); }
+}
